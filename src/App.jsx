@@ -55,7 +55,7 @@ function App() {
           <Plus /> Add Image
         </button>
         <div>
-          <img src={src} alt="Selected" className='max-w-full max-h-96 object-contain' />
+          {src && <img src={src} alt="Selected" className='max-w-full max-h-96 object-contain' />}
 
         </div>
 
